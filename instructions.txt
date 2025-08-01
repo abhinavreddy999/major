@@ -1,0 +1,6 @@
+install python 3.7 and then install all packages given in requirements.txt file
+
+
+install nltk software by clicking on 'download_nltk.bat' 
+In window click on Download button to install all nltk packages. After downloading all packages window colour chanage to green 
+Then close window and then run code
